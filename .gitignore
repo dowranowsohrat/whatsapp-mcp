@@ -1,0 +1,6 @@
+store/
+whatsapp-bridge/whatsapp-bridge
+whatsapp-bridge/whatsapp-bridge.exe
+__pycache__/
+.venv/
+*.db
